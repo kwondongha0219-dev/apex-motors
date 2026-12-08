@@ -1,0 +1,28 @@
+APEX Motors photo credits
+Images provided by Unsplash. Source URLs (downloaded for this local demo):
+
+porsche-hero.jpg
+Black Porsche Panamera Turbo, rear three-quarter view driving on highway, overcast sky.
+https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1800&q=85
+
+camaro.jpg
+Silver Chevrolet Camaro, front three-quarter view, dark luxury-car showroom.
+https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=85
+
+huracan-white.jpg
+White Lamborghini Huracán, front three-quarter view outdoors.
+https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=crop&w=1200&q=85
+
+chiron.jpg
+White Bugatti Chiron, close frontal view at night.
+https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=1200&q=85
+
+ferrari-458.jpg
+Yellow Ferrari 458 with rally decals, front three-quarter view on road.
+https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1200&q=85
+
+huracan-yellow.jpg
+Yellow Lamborghini Huracán, side three-quarter view on city street.
+https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1200&q=85
+
+All listing data is fictional demonstration data. Photos are illustrative; trim, model year and specifications are not verified by the photographs.
