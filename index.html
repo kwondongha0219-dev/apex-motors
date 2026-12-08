@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101215">
+  <meta name="description" content="APEX Motors — a curated collection of extraordinary sports cars. An interactive local demonstration showroom.">
+  <title>APEX Motors — For the love of the drive.</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#inventory">Skip to inventory</a>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="APEX Motors home"><span class="brand-mark">A</span><span>APEX<span class="brand-sub">MOTORS</span></span></a>
+    <button class="menu-button" aria-expanded="false" aria-controls="navigation" aria-label="Toggle navigation"><span></span><span></span></button>
+    <nav id="navigation" aria-label="Main navigation"><a href="#inventory">The collection</a><a href="#philosophy">Our philosophy</a><a href="#visit">The showroom</a></nav>
+    <button class="button header-cta" data-enquire="">Arrange a viewing <span class="button-dot"></span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/porsche-hero.jpg" alt="Black Porsche Panamera photographed on an open road" fetchpriority="high" width="1800" height="1125">
+      <div class="hero-shade"></div>
+      <div class="hero-content wrap">
+        <p class="eyebrow"><span class="blue-line"></span> EXCEPTIONAL CARS. EXTRAORDINARY DRIVES.</p>
+        <h1 id="hero-title">FOR THE LOVE<br>OF THE <em>DRIVE.</em></h1>
+        <p class="hero-description">Some cars get you there.<br>Others make you forget the destination.</p>
+        <a class="button button-blue" href="#inventory">Explore the collection <span class="button-dot"></span></a>
+      </div>
+      <div class="hero-bottom wrap"><div><span class="tiny-label">THE APEX STANDARD</span><p>Carefully selected. Personally driven.</p></div><a href="#inventory" class="scroll-link">SCROLL TO DISCOVER <span>↓</span></a></div>
+      <span class="hero-caption">THE OPEN ROAD IS CALLING.</span>
+    </section>
+
+    <section class="inventory section-pad wrap" id="inventory" aria-labelledby="inventory-title">
+      <div class="section-heading"><div><p class="eyebrow">THE COLLECTION</p><h2 id="inventory-title">Engineered to move you.</h2></div><p>A considered selection of icons.<br> Find the one that feels like you.</p></div>
+      <div class="catalog-toolbar">
+        <div class="brand-filters" role="group" aria-label="Filter by brand"><button class="filter active" data-brand="all" aria-pressed="true">All marques</button><button class="filter" data-brand="Porsche" aria-pressed="false">Porsche</button><button class="filter" data-brand="Lamborghini" aria-pressed="false">Lamborghini</button><button class="filter" data-brand="Ferrari" aria-pressed="false">Ferrari</button><button class="filter" data-brand="Bugatti" aria-pressed="false">Bugatti</button><button class="filter" data-brand="Chevrolet" aria-pressed="false">Chevrolet</button></div>
+        <div class="catalog-controls"><label class="search-field"><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Find your next drive" aria-label="Search vehicles"></label><label class="sort-field"><span class="sr-only">Sort vehicles</span><select id="sort"><option value="featured">Curated order</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="power">Power: high to low</option></select></label></div>
+      </div>
+      <div class="results-heading"><p id="result-count" role="status"></p><button class="text-button" id="reset-filters">Reset filters</button></div>
+      <div id="vehicle-grid" class="vehicle-grid"></div>
+      <div class="empty-state" id="empty-state" hidden><h3>A different road awaits.</h3><p>No vehicles match your search. Try another marque or clear your filters.</p><button class="button button-blue" id="empty-reset">Show all vehicles</button></div>
+      <p class="demo-note">Demonstration inventory · Illustrative specifications and prices in CAD · Photography is representative</p>
+    </section>
+
+    <section class="philosophy section-pad" id="philosophy" aria-labelledby="philosophy-title"><div class="wrap philosophy-layout"><div class="philosophy-visual"><img src="assets/camaro.jpg" alt="Sculpted sports car bodywork" loading="lazy" width="1200" height="800"><span>PRECISION IN EVERY DETAIL.</span></div><div class="philosophy-copy"><p class="eyebrow">BEYOND THE SPEC SHEET</p><h2 id="philosophy-title">A great car.<br> An even better feeling.</h2><p>We believe the right car is the one you keep thinking about. The shape you look back at. The engine note you recognise before you see it.</p><p>Our demonstration showroom puts the details at your fingertips, so you can spend more time imagining the drive.</p><div class="signature">The APEX philosophy <span>EST. FOR ENTHUSIASTS</span></div></div></div></section>
+
+    <section class="visit section-pad wrap" id="visit" aria-labelledby="visit-title"><div><p class="eyebrow">MAKE IT PERSONAL</p><h2 id="visit-title">Your next chapter<br>starts in the driver’s seat.</h2><p>Explore the collection in a private, unhurried viewing.</p></div><div class="visit-card"><span class="tiny-label">THE APEX SHOWROOM</span><h3>Toronto, Ontario</h3><p>Private viewings by appointment.<br>Monday–Saturday · 10:00–18:00</p><button class="button button-blue" data-enquire="">Request a viewing <span class="button-dot"></span></button><small>This is a fictional showroom. Requests stay on your device.</small></div></section>
+  </main>
+
+  <footer class="site-footer wrap"><a class="footer-brand" href="#home">APEX / MOTORS</a><p>Built for the love of the drive.</p><span>LOCAL LEARNING PROJECT · 2026</span></footer>
+  <aside class="compare-tray" id="compare-tray" aria-label="Vehicle comparison" hidden><div><span class="tiny-label">YOUR SHORTLIST</span><p id="compare-count"></p></div><div id="compare-names" class="compare-names"></div><button class="button button-blue" id="open-compare">Compare vehicles</button><button class="icon-button" id="clear-compare" aria-label="Clear comparison">×</button></aside>
+  <dialog id="detail-dialog" class="detail-dialog" aria-labelledby="detail-title"><div id="detail-content"></div><button class="dialog-close icon-button" aria-label="Close vehicle details" autofocus>×</button></dialog>
+  <dialog id="compare-dialog" aria-labelledby="compare-title"><div class="dialog-heading"><p class="eyebrow">SIDE BY SIDE</p><h2 id="compare-title">Find your kind of extraordinary.</h2></div><div id="compare-table" class="table-scroll"></div><button class="dialog-close icon-button" aria-label="Close vehicle comparison">×</button></dialog>
+  <dialog id="enquiry-dialog" class="enquiry-dialog" aria-labelledby="enquiry-title"><p class="eyebrow">LET’S TALK CARS</p><h2 id="enquiry-title">A closer look.</h2><p id="enquiry-car"></p><form id="enquiry-form"><label>Your name<input name="name" autocomplete="name" required maxlength="80" placeholder="Alex Morgan"></label><label>Email address<input name="email" type="email" autocomplete="email" required maxlength="120" placeholder="alex@example.com"></label><label>Preferred date<input name="date" id="viewing-date" type="date" required></label><label>A note for the team <span>(optional)</span><textarea name="message" rows="3" maxlength="600" placeholder="Tell us what caught your eye."></textarea></label><p class="demo-note">Local demo only. No email is sent and no appointment is booked.</p><button class="button button-blue" type="submit">Save viewing request</button></form><button class="dialog-close icon-button" aria-label="Close viewing request">×</button></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
