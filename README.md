@@ -2,7 +2,7 @@
 
 A responsive luxury vehicle showroom with searchable inventory, comparison and local viewing-request demos.
 
-An independent, AI-assisted frontend demonstration built with **HTML, CSS and vanilla JavaScript**. No framework, runtime dependencies, backend or API keys are required.
+An independent, AI-assisted frontend demonstration built with **HTML, CSS and vanilla JavaScript**. No framework, build step, backend or API keys are required for the application. Optional visitor analytics is configured separately.
 
 **Live demo:** [APEX Motors](https://kwondongha0219-dev.github.io/apex-motors/)
 
@@ -66,3 +66,7 @@ Browser data is local to the origin and is not included in the repository. All t
 Photography is bundled from Unsplash and remains subject to its [license](https://unsplash.com/license). Sources are listed in [asset credits](assets/SOURCES.txt). Images are representative, not verification of a vehicle’s trim, year or condition.
 
 A source-code license has not been selected; third-party asset terms remain separate. This project is a portfolio/learning demonstration, not a claim of unaided authorship or a production service.
+
+## Visitor statistics
+
+Cloudflare Web Analytics is configured for this project. Counts begin with this installation; past visits cannot be recovered. See [analytics setup and privacy details](docs/ANALYTICS.md). The free application works when tracking is disabled or blocked.
